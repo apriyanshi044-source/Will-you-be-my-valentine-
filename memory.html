@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Memory</title>
+  <style>
+    body {
+      background: #fff0f6;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    img {
+      width: 200px;
+      cursor: pointer;
+    }
+    #photo {
+      display: none;
+      margin-top: 20px;
+      width: 250px;
+      border-radius: 20px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 20px;
+      background: #ff6f91;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div>
+  <h2>Scan or Tap the QR 💖</h2>
+
+  <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=LoveYou">
+
+  <br><br>
+  <button onclick="showPhoto()">Tap here</button>
+
+  <br>
+  <!--photo.jpg-->
+  <img id="photo" src="Heartwarming-Bear-Hug.jpg">
+</div>
+
+<script>
+  function showPhoto() {
+    document.getElementById("photo").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
